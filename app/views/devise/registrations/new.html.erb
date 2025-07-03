@@ -6,6 +6,11 @@
       <%= render "devise/shared/error_messages", resource: resource %>
 
       <div>
+        <%= f.label :username, class: "block text-gray-700 text-sm font-bold mb-2" %>
+        <%= f.text_field :username, autofocus: true, autocomplete: "username", class: "shadow appearance-none border w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" %>
+      </div>
+
+      <div>
         <%= f.label :email, class: "block text-gray-700 text-sm font-bold mb-2" %>
         <%= f.email_field :email, autofocus: true, autocomplete: "email", class: "shadow appearance-none border w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" %>
       </div>

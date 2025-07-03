@@ -1,0 +1,22 @@
+<header class="bg-gradient-to-r from-indigo-500 to-purple-600 shadow-lg">
+  <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+    <!-- Logo or App Name -->
+    <div class="flex items-center space-x-2">
+      <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+      </svg>
+      <span class="text-white font-bold text-xl">Calendar App</span>
+    </div>
+
+    <!-- User Info and Logout Button -->
+    <div class="flex items-center space-x-4">
+      <div class="flex items-center space-x-2">
+        <div class="w-8 h-8 bg-white flex items-center justify-center">
+          <span class="text-indigo-600 font-semibold"><%= current_user.username[0].upcase %></span>
+        </div>
+        <span class="text-white font-medium"><%= current_user.username %></span>
+      </div>
+      <%= link_to "Logout", destroy_user_session_path, data: { confirm: "Are you sure you want to logout?", "turbo-method" => "delete" }, class: "px-4 py-2 bg-white text-indigo-600 hover:bg-indigo-100 transition duration-300 font-medium" %>
+    </div>
+  </div>
+</header>
